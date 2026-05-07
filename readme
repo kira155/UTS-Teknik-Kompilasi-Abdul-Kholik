@@ -1,0 +1,25 @@
+# UTS Teknik Kompilasi
+
+Nama : Abdul Kholik  
+NIM : 231011400097  
+
+## Deskripsi Program
+Program ini merupakan implementasi mini compiler sederhana menggunakan bahasa Python.
+
+Fitur yang dibuat:
+- Lexer
+- Parser
+- Abstract Syntax Tree (AST)
+- Three Address Code (TAC)
+- Mendukung operator pangkat (^)
+
+## Contoh Input
+a ^ 2 + b * c
+
+## Output
+t1 = a ^ 2
+t2 = b * c
+t3 = t1 + t2
+
+## Bahasa Pemrograman
+Python
